@@ -6,7 +6,7 @@
 </div>
 
 
-[![refazvideo](guia/assets/banner.jpg)](https://inematds.github.io/refazvideo/guia/)
+[![refazvideo](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -16,7 +16,7 @@ O refazvideo êÂ© um passo a passo, com ferramentas prontas, para um agente 
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/refazvideo/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ---
 
@@ -44,18 +44,18 @@ confere quadros e entrega (Telegram e/ou YouTube). O formulêÂ¡rio do pedido
 
 ## PrêÂ©-requisitos
 
-- [`explicavideos`](https://github.com/inematds/explicavideos) (motor de render, HyperFrames 0.8.77) e `inemavox` (download/transcriêÂ§êÂ£o).
+- [`explicavideos`](https://github.com/linnoff88-dev/explicavideos) (motor de render, HyperFrames 0.8.77) e `ARCKHÉvox` (download/transcriêÂ§êÂ£o).
 - Conta HeyGen com avatar prêÂ³prio, logada num perfil de navegador (`heygen-studio.mjs` usa o estêÂºdio, nêÂ£o a API).
 - `ffmpeg`, Python 3 com Pillow, Node 20+. Opcional: bot Telegram (openpcbotv3) e `yt-pubx`.
 
-Os caminhos de exemplo sêÂ£o os da mêÂ¡quina do INEMA (`/home/nmaldaner/...`); troque pelos seus.
+Os caminhos de exemplo sêÂ£o os da mêÂ¡quina do ARCKHÉ (`/home/nmaldaner/...`); troque pelos seus.
 
 ## Uso responsêÂ¡vel
 
 Use referêÂªncias que vocêÂª pode reaproveitar. O vêÂ­deo novo êÂ© uma explicaêÂ§êÂ£o prêÂ³pria, com roteiro reescrito;
 nêÂ£o reproduza o vêÂ­deo original nem mostre o rosto de quem o apresentou.
 
-Projetos e cursos gratuitos: https://inema.club
+Projetos e cursos gratuitos: https://ARCKHÉ AI
 
 ---
 

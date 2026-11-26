@@ -67,7 +67,7 @@ const host=document.getElementById("scenes");
 SCENES.forEach((s,i)=>{
   const w=s.speech.split(/\s+/).length; words+=w;
   const shots=(MAP[i]||[]).map(t=>`<figure><img src="${IMGS[t]}" alt="Quadro do vídeo original em ${Math.floor(t/60)}:${String(t%60).padStart(2,"0")}" loading="lazy"><figcaption>original ${Math.floor(t/60)}:${String(t%60).padStart(2,"0")} · media</figcaption></figure>`).join("")
-    || `<div class="prim">Sem print: cena desenhada com primitivos do v2 (bullets em linha + CTA inema.club).</div>`;
+    || `<div class="prim">Sem print: cena desenhada com primitivos do v2 (bullets em linha + CTA ARCKHÉ AI).</div>`;
   const el=document.createElement("section");el.className="scene";
   el.innerHTML=`<div><div class="meta"><span class="num">Cena ${String(i+1).padStart(2,"0")}</span><span class="chap">${esc(s.chapter)} · ${esc(s.kind)}</span></div>
   <h2>${esc(s.title)}</h2><p class="take">${esc(s.takeaway)}</p><p class="speech">${mark(s.speech)}</p>
@@ -75,5 +75,5 @@ SCENES.forEach((s,i)=>{
   <div class="dur">${w} palavras · ~${Math.round(w/150*60)} s · fonte ${esc(s.source.replace("youtube:uTU5Ihgl_7Q@","original "))}</div></div>
   <div class="shots">${shots}</div>`;
   host.appendChild(el)});
-document.getElementById("facts").innerHTML=`<span><b>${SCENES.length}</b> cenas</span><span><b>${words}</b> palavras</span><span>~<b>${(words/150).toFixed(1)}</b> min narrados</span><span>16:9 · avatar Nei · voz INEMA TIME</span><span><b>${Object.keys(IMGS).length}</b> quadros do original</span>`;
+document.getElementById("facts").innerHTML=`<span><b>${SCENES.length}</b> cenas</span><span><b>${words}</b> palavras</span><span>~<b>${(words/150).toFixed(1)}</b> min narrados</span><span>16:9 · avatar Nei · voz ARCKHÉ TIME</span><span><b>${Object.keys(IMGS).length}</b> quadros do original</span>`;
 </script>

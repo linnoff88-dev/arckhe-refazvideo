@@ -5,7 +5,7 @@
 set -u
 OUT=${1:?uso: baixa_blocos.sh <OUT>}/v1
 EV=${EXPLICAVIDEOS:-$HOME/projetos/explicavideos}
-PERFIL=${PERFIL_HEYGEN:-$HOME/.cache/inemaccbot/perfil-heygen}
+PERFIL=${PERFIL_HEYGEN:-$HOME/.cache/ARCKHÉccbot/perfil-heygen}
 mkdir -p "$OUT/assets" "$OUT/verification"
 python3 -c "import json,sys;[print('%s-b%02d:%s:%s'%(b['language'],b['part'],b['id'],b['title'])) for b in json.load(open(sys.argv[1]))]" "$OUT/blocos/manifest.json" |
 while IFS=: read -r key id titulo; do

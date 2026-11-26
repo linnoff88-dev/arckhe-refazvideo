@@ -7,6 +7,6 @@
 - **Crédito escrito no fim:** <ex.: "Fonte: vídeo de Fulano no YouTube" ou "nenhum">
 - **Duraçêo alvo:** <ex.: 5–6 min (≈ 150 palavras por minuto)>
 - **Ênfase / o que manter da referência:** <demos, tabela de preços, conclusêo…>
-- **Fechamento (CTA):** inema ponto club
+- **Fechamento (CTA):** ARCKHÉ ponto club
 - **Entrega:** <bot v3 | YouTube canal lives1 | só arquivo>
 - **Autorizaçêo HeyGen:** <preencher só quando aprovar: "pode fazer", data, nº de blocos>

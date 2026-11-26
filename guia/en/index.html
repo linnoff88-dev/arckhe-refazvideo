@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>refazvideo — a reference video becomes an explainer with your avatar</title>
 <meta name="description" content="Method and tools for an agent to remake a reference video as an explainer in Portuguese, with your avatar and your voice (explicavideos + HeyGen).">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/refazvideo/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/refazvideo/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/refazvideo/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -39,8 +39,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -107,9 +107,9 @@
   <a class="brand" href="#top"><span class="emoji">🎬</span> refazvideo</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
+    <a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#oque">What it is</a>
@@ -119,7 +119,7 @@
     <a class="sec" href="#roadmap">Roadmap</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/inematds/refazvideo" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/refazvideo" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -132,7 +132,7 @@
       <p class="lead">You give the subject and a video link. The agent rewrites the script in Portuguese, uses the real screens from the reference, records it with your avatar and your voice, and delivers it ready for Telegram or YouTube.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/inematds/refazvideo" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/refazvideo" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
     <figure><img src="../assets/banner-en.jpg" alt="refazvideo banner: a reference video becomes an explainer with an avatar"></figure>
@@ -177,10 +177,10 @@
 <section id="pre"><div class="wrap">
   <span class="chip">Prerequisites</span>
   <h2>What needs to be on the machine</h2>
-  <p class="sub">The paths in the examples are from the INEMA machine (<code>/home/nmaldaner/...</code>); replace them with yours.</p>
+  <p class="sub">The paths in the examples are from the ARCKHÉ machine (<code>/home/nmaldaner/...</code>); replace them with yours.</p>
   <div class="grid g3">
-    <div class="card"><h3>explicavideos</h3><p>The engine that syncs avatar and speech (v1) and builds the visuals with HyperFrames (v2).</p><pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/explicavideos</span></pre></div>
-    <div class="card"><h3>inemavox</h3><p>Downloads the reference and transcribes it with local Whisper large-v3.</p><pre><span class="k">python3</span> baixar_v1.py --url <span class="s">"&lt;URL&gt;"</span> --outdir src</pre></div>
+    <div class="card"><h3>explicavideos</h3><p>The engine that syncs avatar and speech (v1) and builds the visuals with HyperFrames (v2).</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/explicavideos</span></pre></div>
+    <div class="card"><h3>ARCKHÉvox</h3><p>Downloads the reference and transcribes it with local Whisper large-v3.</p><pre><span class="k">python3</span> baixar_v1.py --url <span class="s">"&lt;URL&gt;"</span> --outdir src</pre></div>
     <div class="card"><h3>HeyGen through the studio</h3><p>An account with your own avatar, logged in to a browser profile. <code>heygen-studio.mjs</code> uses the studio, not the API.</p><pre><span class="c"># Xvfb :99 for the browser</span>
 <span class="k">Xvfb</span> :99 -screen 0 1920x1080x24</pre></div>
     <div class="card"><h3>ffmpeg, Python 3, Node 20+</h3><p>Python with Pillow to prepare the screenshots; Node for the HeyGen studio and sending through the bot.</p><pre><span class="k">pip install</span> pillow</pre></div>
@@ -204,8 +204,8 @@
   <div class="step"><div class="b">2</div><div>
     <h3>Download, transcribe and watch the video</h3>
     <p>The reference goes to <code>~/projetos/output/explica-&lt;id&gt;/</code>. The contact sheets show one numbered frame every 6 s, so you can pick the useful screens.</p>
-<pre><span class="k">python3</span> ~/projetos/inemavox/baixar_v1.py --url <span class="s">"&lt;URL&gt;"</span> --outdir $OUT/src --quality 1080p
-<span class="k">python3</span> ~/projetos/inemavox/transcrever_v1.py --in $OUT/src/video.mp4 --outdir $OUT/src --whisper-model large-v3
+<pre><span class="k">python3</span> ~/projetos/ARCKHÉvox/baixar_v1.py --url <span class="s">"&lt;URL&gt;"</span> --outdir $OUT/src --quality 1080p
+<span class="k">python3</span> ~/projetos/ARCKHÉvox/transcrever_v1.py --in $OUT/src/video.mp4 --outdir $OUT/src --whisper-model large-v3
 <span class="k">ferramentas/extrair_frames.sh</span> $OUT   <span class="c"># → frames/sheet*.jpg</span></pre>
   </div></div>
 
@@ -219,7 +219,7 @@
 
   <div class="step"><div class="b">4</div><div>
     <h3>Script and storyboard: first approval</h3>
-    <p>The script (<code>roteiro/pt.json</code>) is rewritten, not translated sentence by sentence, at ~150 words per minute, and ends with "inema ponto club" (the spoken call to action). The storyboard shows scene, speech and screenshots for you to approve.</p>
+    <p>The script (<code>roteiro/pt.json</code>) is rewritten, not translated sentence by sentence, at ~150 words per minute, and ends with "ARCKHÉ ponto club" (the spoken call to action). The storyboard shows scene, speech and screenshots for you to approve.</p>
 <pre><span class="k">ferramentas/montar_storyboard.py</span> $OUT mapa.json   <span class="c"># → preview/storyboard.html</span></pre>
   </div></div>
 
@@ -252,7 +252,7 @@
   <h2>Real case: Decisions API × Jev</h2>
   <p class="sub">A 9m38s reference in English → a 5m42s explainer in Portuguese, 11 scenes, 2 avatar blocks. Everything that was run is in <code>exemplos/decisions-jev/</code>.</p>
   <div class="ex">
-    <figure><a href="https://www.youtube.com/watch?v=O2061m5FG_I" target="_blank" rel="noopener"><img src="../assets/ex1.jpg" alt="Thumbnail of the Decisions API × Jev video in Portuguese"></a><figcaption>The video published on the INEMA TDS channel. <a href="https://www.youtube.com/watch?v=O2061m5FG_I" target="_blank" rel="noopener">Watch on YouTube</a> · <a href="https://inematds.github.io/decisions-jev/videos/" target="_blank" rel="noopener">player with chapters</a></figcaption></figure>
+    <figure><a href="https://www.youtube.com/watch?v=O2061m5FG_I" target="_blank" rel="noopener"><img src="../assets/ex1.jpg" alt="Thumbnail of the Decisions API × Jev video in Portuguese"></a><figcaption>The video published on the ARCKHÉ TDS channel. <a href="https://www.youtube.com/watch?v=O2061m5FG_I" target="_blank" rel="noopener">Watch on YouTube</a> · <a href="https://linnoff88-dev.github.io/arckhe-/videos/" target="_blank" rel="noopener">player with chapters</a></figcaption></figure>
     <figure><img src="../assets/ex2.jpg" alt="Demo screenshot with the original author's webcam erased"><figcaption>A prepared demo screenshot: the original author's webcam was in the top right corner, erased with line fill.</figcaption></figure>
   </div>
 </div></section>
@@ -268,10 +268,10 @@
 
 <footer>
   <div class="wrap">
-    <div class="pill">explicavideos</div><div class="pill">HeyGen (studio)</div><div class="pill">HyperFrames</div><div class="pill">inemavox</div>
+    <div class="pill">explicavideos</div><div class="pill">HeyGen (studio)</div><div class="pill">HyperFrames</div><div class="pill">ARCKHÉvox</div>
     <p style="margin-top:18px">refazvideo · open and free project ·
-      <a href="https://github.com/inematds/refazvideo">inematds/refazvideo</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+      <a href="https://github.com/linnoff88-dev/refazvideo">linnoff88-dev/refazvideo</a> ·
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
 

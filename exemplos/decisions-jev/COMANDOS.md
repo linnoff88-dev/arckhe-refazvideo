@@ -5,14 +5,14 @@ Publicado: https://www.youtube.com/watch?v=O2061m5FG_I (canal lives1). `OUT=~/pr
 
 ## Pedido
 - Assunto: o que é a Decisions API da OpenAI e como se compara ao Jev (custo, velocidade, acerto, 3 demos).
-- Fala sem citar o apresentador original; crédito escrito no fim ("Fonte: vídeo de Mark Kashef no YouTube", pedido depois). Termos técnicos em inglês. Fechar com inema ponto club.
+- Fala sem citar o apresentador original; crédito escrito no fim ("Fonte: vídeo de Mark Kashef no YouTube", pedido depois). Termos técnicos em inglês. Fechar com ARCKHÉ ponto club.
 - Entrega: bot v3; depois "publica na lives1".
 
 ## Comandos
 ```bash
 # 1. referência
-python3 ~/projetos/inemavox/baixar_v1.py --url "https://www.youtube.com/watch?v=uTU5Ihgl_7Q" --outdir $OUT/src --quality 1080p
-python3 ~/projetos/inemavox/transcrever_v1.py --in $OUT/src/video.mp4 --outdir $OUT/src --whisper-model large-v3
+python3 ~/projetos/ARCKHÉvox/baixar_v1.py --url "https://www.youtube.com/watch?v=uTU5Ihgl_7Q" --outdir $OUT/src --quality 1080p
+python3 ~/projetos/ARCKHÉvox/transcrever_v1.py --in $OUT/src/video.mp4 --outdir $OUT/src --whisper-model large-v3
 ferramentas/extrair_frames.sh $OUT
 
 # 2. prints (20 tempos escolhidos nas folhas)
@@ -35,7 +35,7 @@ EXPLICAVIDEOS_CONFIG=examples/decisions-jev.json python3 explica.py prepare
 systemd-run --user --collect --unit=explicavideos-display /usr/bin/Xvfb :99 -screen 0 1920x1080x24 -nolisten tcp
 # HeyGen pelo estúdio (depois de gravar $OUT/v1/APROVADO_HEYGEN)
 for n in 01 02; do DISPLAY=:99 timeout 600 node engine/heygen-studio.mjs --titulo EXPLICA-DECISIONS-JEV-PT-B$n-v1 \
-  --fala-arquivo $OUT/v1/blocos/pt-b$n.txt --perfil ~/.cache/inemaccbot/perfil-heygen --template TEMPLATE-AVATAR16 \
+  --fala-arquivo $OUT/v1/blocos/pt-b$n.txt --perfil ~/.cache/ARCKHÉccbot/perfil-heygen --template TEMPLATE-AVATAR16 \
   > $OUT/v1/verification/submit-pt-$n.log 2>&1; grep -o 'create-v4/[a-f0-9]\{32\}' $OUT/v1/verification/submit-pt-$n.log | head -1; done
 # → gravar cada id em v1/blocos/manifest.json ("id", "status":"submitted", "via":"estudio")
 ~/projetos/refazvideo/ferramentas/baixa_blocos.sh $OUT

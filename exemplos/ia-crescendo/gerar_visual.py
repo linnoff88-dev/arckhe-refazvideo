@@ -95,7 +95,7 @@ S = {
    m("E agora, as dicas", "12-dicas", 1), m("Dois:", "12-dicas", 2), m("Três:", "12-dicas", 3), m("Quatro:", "12-dicas", 4), m("Cinco:", "12-dicas", 5),
    st("A IA cresceu sete", "A IA cresceu **7×** em um ano"),
    st("Eu montei um curso", "Curso grátis: **as 7 etapas** com diagramas e prática"),
-   {"type": "media", "at": "Tá tudo no", "src": str(Path.home() / "projetos/output/ia-crescendo/media/cta-print.png"), "focus": [0.5, 0.4], "zoom": [1.0, 1.08], "calm": True, "label": "**inema.club**"},
+   {"type": "media", "at": "Tá tudo no", "src": str(Path.home() / "projetos/output/ia-crescendo/media/cta-print.png"), "focus": [0.5, 0.4], "zoom": [1.0, 1.08], "calm": True, "label": "**ARCKHÉ AI**"},
  ],
 }
 

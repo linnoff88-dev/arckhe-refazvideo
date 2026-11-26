@@ -70,7 +70,7 @@ prender a pessoa do primeiro ao último segundo. A pergunta do dono vira o check
 | "onde está o medo ou a curiosidade" | loop aberto: "no fim eu te conto…" |
 | "tem passo a passo que me mantém" | 3 passos numerados no MESMO exemplo ("passo 1 de 3" na tela) |
 | "promessas que me retêm até o fim" | promessa pequena entre os passos + a prova com número real + o loop fechado |
-| "o CTA me faz querer ser parte da comunidade" | pertencimento: "é isso que a gente faz toda semana no inema ponto club" + catálogo real + pergunta |
+| "o CTA me faz querer ser parte da comunidade" | pertencimento: "é isso que a gente faz toda semana no ARCKHÉ ponto club" + catálogo real + pergunta |
 
 O passo 0 passa a ser **pesquisar os ganchos de quem fala do assunto**, antes do roteiro. Levante títulos e a primeira
 fala (0–35 s) dos vídeos mais vistos e grave em `$OUT/ganchos/LISTA.md`. Modelo:
@@ -88,9 +88,9 @@ O arco é o mesmo do rtex (`~/projetos/rtex/README.md`, Decisões), esticado par
 
 ## Passo a passo
 
-1. **Baixar e transcrever a referência** (inemavox):
-   `python3 ~/projetos/inemavox/baixar_v1.py --url <URL> --outdir $OUT/src --quality 1080p`
-   `python3 ~/projetos/inemavox/transcrever_v1.py --in $OUT/src/video.mp4 --outdir $OUT/src --whisper-model large-v3`
+1. **Baixar e transcrever a referência** (ARCKHÉvox):
+   `python3 ~/projetos/ARCKHÉvox/baixar_v1.py --url <URL> --outdir $OUT/src --quality 1080p`
+   `python3 ~/projetos/ARCKHÉvox/transcrever_v1.py --in $OUT/src/video.mp4 --outdir $OUT/src --whisper-model large-v3`
 2. **Ver o vídeo**: `ferramentas/extrair_frames.sh $OUT` → folhas `frames/sheet*.jpg` (1 quadro a cada 6 s,
    numerados). Escolher os tempos com telas úteis (slides, demos, tabelas).
 3. **Prints**: `ffmpeg -ss <t> -i src/video.mp4 -frames:v 1 media/raw-<t>.png`, depois
@@ -105,23 +105,23 @@ O arco é o mesmo do rtex (`~/projetos/rtex/README.md`, Decisões), esticado par
    **Re-tese da abertura (1.6.1, D20, dono 12/11/2026: "nêo adianta estar claro e correto se nêo chama atençêo, nêo mexe
    na dor ou desejo").** A referência abre do jeito do autor dela (muitas vezes técnico ou de inventário); a abertura do
    refeito é NOSSA. Antes do roteiro, grave `$OUT/chamada.json` (dor_ou_desejo, quem, nucleo, por_que_importa, metodo,
-   formato; regra `~/projetos/inema-design/regras/chamada.md`): nos primeiros ~15 s a dor ou o desejo de quem assiste, em
+   formato; regra `~/projetos/ARCKHÉ-design/regras/chamada.md`): nos primeiros ~15 s a dor ou o desejo de quem assiste, em
    "você"; com método, o nome dito até ~20 s e no fecho; os termos técnicos ficam no meio, explicados. Fecho: pergunta de
-   verdade + "no inema ponto club", nunca "comenta PALAVRA" nem "me pede o link". Portêo antes do avatar:
+   verdade + "no ARCKHÉ ponto club", nunca "comenta PALAVRA" nem "me pede o link". Portêo antes do avatar:
    `python3 ~/projetos/explicavideos/engine/v2/checar_chamada.py $OUT --roteiro $OUT/roteiro/pt.json --sem-titulo` → `chamada ok`.
    O título do YouTube sai do `nucleo`, sem contagem de inventário.
    Atençêo (nêo só forma): `python3 ~/projetos/explicavideos/engine/v2/critico_chamada.py $OUT --roteiro $OUT/roteiro/pt.json`
    (nota ≥ 7 e as 5 perguntas sim; use o `melhorar`, até 2 rodadas). Nêo passou na 2ª = PARA: reescreva com outro gatilho
    (seçêo Retençêo) antes de gravar o avatar; o crítico sai com erro desde a explicavideos 2.27.11. Seguir com a nota fraca
    só com ordem do dono, com `CRITICO_SEGUE=1` e a nota no storyboard.
-   `labels`: **≤ 4 em `kind: compare`, ≤ 5 nas demais**, curtos. Fecha com CTA "inema ponto club".
+   `labels`: **≤ 4 em `kind: compare`, ≤ 5 nas demais**, curtos. Fecha com CTA "ARCKHÉ ponto club".
 5. **Prévia para o dono**: storyboard (cena → fala → prints). Esperar o "pode fazer".
 6. **Config explicavideos**: copiar `modelos/config-v1.json` e `modelos/config-v2.json` para
    `~/projetos/explicavideos/examples/<id>.json` e `<id>-v2.json` (trocar `<ID>`, `<OUT>`, `whisper_prompt`
    com nomes e termos). `python3 explica.py --config examples/<id>.json prepare` (o env EXPLICAVIDEOS_CONFIG é ignorado pelo explica.py) → `v1/blocos/`.
    Se o `prepare` recusar ("Generation started…"), rodar `engine/prepare.py` **e** `engine/build_scene_templates.py` (sem os templates o render v1 falha com `templates/pt/scene-01.html` ausente).
 7. **HeyGen pelo estúdio** (após APROVADO_HEYGEN), por bloco, com Xvfb `:99` no ar:
-   `DISPLAY=:99 node engine/heygen-studio.mjs --titulo <TÍTULO> --fala-arquivo $OUT/v1/blocos/pt-bNN.txt --perfil ~/.cache/inemaccbot/perfil-heygen --template TEMPLATE-AVATAR16`
+   `DISPLAY=:99 node engine/heygen-studio.mjs --titulo <TÍTULO> --fala-arquivo $OUT/v1/blocos/pt-bNN.txt --perfil ~/.cache/ARCKHÉccbot/perfil-heygen --template TEMPLATE-AVATAR16`
    Gravar o id (`create-v4/<id>` do log) no `manifest.json` (`status: submitted`, `via: estudio`).
    Baixar: `ferramentas/baixa_blocos.sh $OUT` (espera até 2 h por bloco; HeyGen fica em 0% um bom tempo e depois anda).
 8. **Render v1** (sincroniza avatar e fala; nêo suba `submit`, `monitor` nem `publish`):
