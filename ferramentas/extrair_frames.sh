@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Folhas de contato da referência: 1 quadro a cada N s (padrão 6), numerados, 24 por folha.
+# Folhas de contato da referência: 1 quadro a cada N s (padrêo 6), numerados, 24 por folha.
 # Uso: ferramentas/extrair_frames.sh <OUT> [intervalo_s]   (lê <OUT>/src/video.mp4, grava <OUT>/frames/)
 # Quadro n da folha ≈ tempo n*intervalo s no vídeo.
 set -euo pipefail

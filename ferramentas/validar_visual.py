@@ -2,7 +2,7 @@
 """Valida roteiro + visual v2 antes do render (pega o que o hyperframes check reprovaria).
 
   - todo `at`/`*_at` existe literalmente na fala da cena ("trecho#2" = 2ª ocorrência)
-  - aviso se o trecho aparece mais de uma vez na cena e não tem #n (casa com a primeira)
+  - aviso se o trecho aparece mais de uma vez na cena e nêo tem #n (casa com a primeira)
   - `label` de shot ≤ 40 caracteres (sem **)
   - `labels` do roteiro: ≤ 4 em kind compare, ≤ 5 nas demais
 
@@ -48,10 +48,10 @@ for f in sys.argv[2:]:
         words = norm(roteiro[int(num) - 1]['speech'])
         acc = []; cues(sc, acc)
         for c in acc:
-            if c == '@start': continue  # marcador do shot hook (frame 0), não é deixa da fala
+            if c == '@start': continue  # marcador do shot hook (frame 0), nêo é deixa da fala
             base, _, k = c.partition('#'); h = hits(words, base)
             if len(h) < int(k or 1):
-                print(f'ERRO {f} cena {num}: cue não está na fala: {c!r}'); erros += 1
+                print(f'ERRO {f} cena {num}: cue nêo está na fala: {c!r}'); erros += 1
             elif len(h) > 1 and not k:
                 print(f'aviso {f} cena {num}: {c!r} aparece {len(h)}x, casa com a 1ª'); avisos += 1
         for sh in shots(sc):

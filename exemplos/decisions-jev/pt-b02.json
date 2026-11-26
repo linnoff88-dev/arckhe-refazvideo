@@ -10,7 +10,7 @@
     },
     {
      "type": "bullets",
-     "at": "São fotos de produtos",
+     "at": "Sêo fotos de produtos",
      "title": "TRÊS CATEGORIAS",
      "layout": "row",
      "items": [
@@ -113,7 +113,7 @@
    "shots": [
     {
      "type": "statement",
-     "at": "A segunda demonstração",
+     "at": "A segunda demonstraçêo",
      "text": "Demo 2: **Jev × Decisions API** lado a lado"
     },
     {
@@ -256,7 +256,7 @@
        "at": "full investigation"
       }
      ],
-     "label": "**full investigation** · mesma conclusão"
+     "label": "**full investigation** · mesma conclusêo"
     }
    ]
   },
@@ -287,8 +287,8 @@
     },
     {
      "type": "bullets",
-     "at": "Cada afirmação recebe",
-     "title": "CADA AFIRMAÇÃO",
+     "at": "Cada afirmaçêo recebe",
+     "title": "CADA AFIRMAÇêO",
      "layout": "row",
      "items": [
       {
@@ -400,7 +400,7 @@
     },
     {
      "type": "media",
-     "at": "Na investigação de quedas",
+     "at": "Na investigaçêo de quedas",
      "src": "/home/nmaldaner/projetos/output/explica-uTU5Ihgl_7Q/media/s-525.png",
      "focus": [
       0.5,
@@ -419,7 +419,7 @@
        "at": "quase metade"
       }
      ],
-     "label": "investigação de quedas · **total test cost**"
+     "label": "investigaçêo de quedas · **total test cost**"
     },
     {
      "type": "media",
@@ -472,8 +472,8 @@
         "at": "Menor custo"
        },
        {
-        "text": "Investigação mediana mais rápida",
-        "at": "Investigação mediana"
+        "text": "Investigaçêo mediana mais rápida",
+        "at": "Investigaçêo mediana"
        }
       ]
      },
@@ -522,7 +522,7 @@
      "at": "E se você quer",
      "text": "inema.club",
      "sub": "projetos e cursos gratuitos",
-     "sub_at": "são gratuitos"
+     "sub_at": "sêo gratuitos"
     }
    ],
    "takeaway": "Fonte: vídeo de **Mark Kashef** no YouTube"

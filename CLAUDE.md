@@ -2,9 +2,9 @@
 
 Leia `AGENTS.md` (playbook completo) e `LICOES.md` antes de começar um vídeo. Caso real em `exemplos/decisions-jev/`.
 
-- Pedido de vídeo novo = assunto + referência → seguir o AGENTS.md na ordem; parar para aprovação no storyboard
+- Pedido de vídeo novo = assunto + referência → seguir o AGENTS.md na ordem; parar para aprovaçêo no storyboard
   e antes do HeyGen (crédito).
-- Commits neste repo: autor `inematds <inematds@gmail.com>`. Nunca commitar MP4/PNG de produção (ficam em `~/projetos/output/`).
+- Commits neste repo: autor `inematds <inematds@gmail.com>`. Nunca commitar MP4/PNG de produçêo (ficam em `~/projetos/output/`).
 
 ## Self-learning
 

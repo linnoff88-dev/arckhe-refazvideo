@@ -194,7 +194,7 @@
     },
     {
      "type": "bullets",
-     "at": "Então toda pergunta",
+     "at": "Entêo toda pergunta",
      "title": "TODA PERGUNTA TEM",
      "layout": "row",
      "items": [
@@ -221,8 +221,8 @@
      "goal": "Comece em minutos",
      "steps": [
       {
-       "title": "Link da documentação",
-       "at": "link da documentação"
+       "title": "Link da documentaçêo",
+       "at": "link da documentaçêo"
       },
       {
        "title": "Entregue ao Codex, Claude ou Gemini",
@@ -290,7 +290,7 @@
     {
      "type": "statement",
      "at": "A API lê",
-     "text": "Opção escolhida + **% de confiança**"
+     "text": "Opçêo escolhida + **% de confiança**"
     }
    ]
   },
@@ -298,11 +298,11 @@
    "shots": [
     {
      "type": "compare",
-     "at": "Agora a comparação",
+     "at": "Agora a comparaçêo",
      "left": {
       "title": "Jev",
       "tone": "neutral",
-      "at": "Agora a comparação",
+      "at": "Agora a comparaçêo",
       "lines": [
        {
         "text": "Evidence: só **text**",
@@ -321,7 +321,7 @@
      "right": {
       "title": "Decisions API",
       "tone": "neutral",
-      "at": "Agora a comparação",
+      "at": "Agora a comparaçêo",
       "lines": [
        {
         "text": "Evidence: **text + images**",
@@ -329,7 +329,7 @@
        },
        {
         "text": "Predicate · choice · score",
-        "at": "são equivalentes"
+        "at": "sêo equivalentes"
        },
        {
         "text": "Várias perguntas por request",
@@ -380,7 +380,7 @@
        "at": "pode recusar"
       }
      ],
-     "label": "custo por milhão de tokens · **refusal**"
+     "label": "custo por milhêo de tokens · **refusal**"
     }
    ]
   }

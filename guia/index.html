@@ -146,13 +146,13 @@
 
 <section id="oque"><div class="wrap">
   <span class="chip">O que é</span>
-  <h2>Explicação própria, sem copiar o vídeo</h2>
+  <h2>Explicaçêo própria, sem copiar o vídeo</h2>
   <p class="sub">O vídeo novo tem roteiro reescrito e o seu rosto. Da referência ficam só as telas que ajudam a entender.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="As etapas do refazvideo: pedido, referência, roteiro, avatar, render e publicação" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="As etapas do refazvideo: pedido, referência, roteiro, avatar, render e publicaçêo" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
-    <div class="card"><h3>🎙️ Sua voz, seu avatar</h3><p>A fala é gerada no HeyGen com o seu avatar, pelo estúdio (sem API), e só depois da sua aprovação, porque custa crédito.</p></div>
+    <div class="card"><h3>🎙️ Sua voz, seu avatar</h3><p>A fala é gerada no HeyGen com o seu avatar, pelo estúdio (sem API), e só depois da sua aprovaçêo, porque custa crédito.</p></div>
     <div class="card"><h3>🖥️ Telas reais da referência</h3><p>Slides, demos e tabelas viram prints com destaques sincronizados à fala. Termos técnicos ficam em inglês.</p></div>
-    <div class="card"><h3>🙈 Autor original fora da tela</h3><p>A fala não cita quem fez a referência e a webcam dele é apagada de cada print. Se você quiser, o crédito aparece escrito no fim.</p></div>
+    <div class="card"><h3>🙈 Autor original fora da tela</h3><p>A fala nêo cita quem fez a referência e a webcam dele é apagada de cada print. Se você quiser, o crédito aparece escrito no fim.</p></div>
   </div>
 </div></section>
 
@@ -177,11 +177,11 @@
 <section id="pre"><div class="wrap">
   <span class="chip">Pré-requisitos</span>
   <h2>O que precisa estar na máquina</h2>
-  <p class="sub">Os caminhos dos exemplos são os da máquina do INEMA (<code>/home/nmaldaner/...</code>); troque pelos seus.</p>
+  <p class="sub">Os caminhos dos exemplos sêo os da máquina do INEMA (<code>/home/nmaldaner/...</code>); troque pelos seus.</p>
   <div class="grid g3">
     <div class="card"><h3>explicavideos</h3><p>O motor que sincroniza avatar e fala (v1) e monta o visual com HyperFrames (v2).</p><pre><span class="k">git clone</span> <span class="s">https://github.com/inematds/explicavideos</span></pre></div>
     <div class="card"><h3>inemavox</h3><p>Baixa a referência e transcreve com Whisper large-v3 local.</p><pre><span class="k">python3</span> baixar_v1.py --url <span class="s">"&lt;URL&gt;"</span> --outdir src</pre></div>
-    <div class="card"><h3>HeyGen pelo estúdio</h3><p>Conta com avatar próprio, logada num perfil de navegador. O <code>heygen-studio.mjs</code> usa o estúdio, não a API.</p><pre><span class="c"># Xvfb :99 para o navegador</span>
+    <div class="card"><h3>HeyGen pelo estúdio</h3><p>Conta com avatar próprio, logada num perfil de navegador. O <code>heygen-studio.mjs</code> usa o estúdio, nêo a API.</p><pre><span class="c"># Xvfb :99 para o navegador</span>
 <span class="k">Xvfb</span> :99 -screen 0 1920x1080x24</pre></div>
     <div class="card"><h3>ffmpeg, Python 3, Node 20+</h3><p>Python com Pillow para preparar os prints; Node para o estúdio HeyGen e o envio pelo bot.</p><pre><span class="k">pip install</span> pillow</pre></div>
     <div class="card"><h3>GPU</h3><p>O Whisper do render v1 roda na GPU. Se der falta de memória, é só zerar o bloco e repetir.</p><pre><span class="k">nvidia-smi</span></pre></div>
@@ -192,13 +192,13 @@
 <section id="guia"><div class="wrap">
   <span class="chip">Guia de uso · passo a passo</span>
   <h2>Pedindo um vídeo novo</h2>
-  <p class="sub">Você só precisa do passo 1 e das duas aprovações. O resto o agente faz seguindo o <code>AGENTS.md</code>; os comandos abaixo são os que ele roda.</p>
+  <p class="sub">Você só precisa do passo 1 e das duas aprovações. O resto o agente faz seguindo o <code>AGENTS.md</code>; os comandos abaixo sêo os que ele roda.</p>
 
   <div class="step"><div class="b">1</div><div>
     <h3>Abra o agente na pasta e faça o pedido</h3>
-    <p>Pode escrever direto no chat ou preencher <code>modelos/pedido.md</code> (assunto, referência, quem não citar, crédito, duração, entrega).</p>
+    <p>Pode escrever direto no chat ou preencher <code>modelos/pedido.md</code> (assunto, referência, quem nêo citar, crédito, duraçêo, entrega).</p>
 <pre><span class="k">cd</span> refazvideo &amp;&amp; <span class="k">claude</span>
-<span class="s">"Faça um vídeo novo. Assunto: &lt;tema&gt;. Referência: &lt;URL&gt;. Não citar: &lt;autor&gt;. Entrega: bot v3."</span></pre>
+<span class="s">"Faça um vídeo novo. Assunto: &lt;tema&gt;. Referência: &lt;URL&gt;. Nêo citar: &lt;autor&gt;. Entrega: bot v3."</span></pre>
   </div></div>
 
   <div class="step"><div class="b">2</div><div>
@@ -218,13 +218,13 @@
   </div></div>
 
   <div class="step"><div class="b">4</div><div>
-    <h3>Roteiro e storyboard: primeira aprovação</h3>
-    <p>O roteiro (<code>roteiro/pt.json</code>) é reescrito, não traduzido frase a frase, a ~150 palavras por minuto, e fecha com "inema ponto club". O storyboard mostra cena, fala e prints para você aprovar.</p>
+    <h3>Roteiro e storyboard: primeira aprovaçêo</h3>
+    <p>O roteiro (<code>roteiro/pt.json</code>) é reescrito, nêo traduzido frase a frase, a ~150 palavras por minuto, e fecha com "inema ponto club". O storyboard mostra cena, fala e prints para você aprovar.</p>
 <pre><span class="k">ferramentas/montar_storyboard.py</span> $OUT mapa.json   <span class="c"># → preview/storyboard.html</span></pre>
   </div></div>
 
   <div class="step"><div class="b">5</div><div>
-    <h3>HeyGen pelo estúdio: segunda aprovação</h3>
+    <h3>HeyGen pelo estúdio: segunda aprovaçêo</h3>
     <p>Só depois do seu "pode fazer", gravado em <code>v1/APROVADO_HEYGEN</code>. Um envio por bloco; o HeyGen pode ficar um bom tempo em 0% e depois termina em minutos.</p>
 <pre><span class="k">DISPLAY=:99 node</span> engine/heygen-studio.mjs --titulo EXPLICA-&lt;ID&gt;-PT-B01-v1 \
   --fala-arquivo $OUT/v1/blocos/pt-b01.txt --template TEMPLATE-AVATAR16
@@ -241,7 +241,7 @@
 
   <div class="step"><div class="b">7</div><div>
     <h3>Conferir e entregar</h3>
-    <p>Antes de entregar, uma folha de quadros espalhados pelo vídeo: rosto alheio, texto cortado, sobreposição. Depois Telegram (cópia 720p, até 49 MB) e/ou YouTube.</p>
+    <p>Antes de entregar, uma folha de quadros espalhados pelo vídeo: rosto alheio, texto cortado, sobreposiçêo. Depois Telegram (cópia 720p, até 49 MB) e/ou YouTube.</p>
 <pre><span class="k">node</span> ferramentas/enviar_bot_v3.mjs $OUT/v2/final/&lt;id&gt;-pt-720p.mp4 <span class="s">"legenda"</span>
 <span class="k">~/projetos/yt-pubx/yt-pubx</span> publicar $OUT/v2/final/&lt;id&gt;-pt.mp4 --canal lives1 --dry-run</pre>
   </div></div>
@@ -261,7 +261,7 @@
   <span class="chip">Roadmap</span>
   <h2>Versões</h2>
   <p class="sub">O que já existe e o que vem a seguir.</p>
-  <div class="phase"><div class="tag">1.0.0</div><div class="d"><strong>Playbook e ferramentas</strong><span>AGENTS.md com os 12 passos, modelos de pedido e config, ferramentas de prints, validação, storyboard, download dos blocos e envio pelo bot.</span></div></div>
+  <div class="phase"><div class="tag">1.0.0</div><div class="d"><strong>Playbook e ferramentas</strong><span>AGENTS.md com os 12 passos, modelos de pedido e config, ferramentas de prints, validaçêo, storyboard, download dos blocos e envio pelo bot.</span></div></div>
   <div class="phase"><div class="tag">1.1.0</div><div class="d"><strong>Webcam por print e crédito escrito</strong><span>Caixa da webcam conferida em cada print, preenchimento por linha no lugar do blur, crédito da fonte escrito na última cena.</span></div></div>
   <div class="phase"><div class="tag">Próximo</div><div class="d"><strong>Outros idiomas</strong><span>O mesmo vídeo em inglês e espanhol pelo fluxo do estúdio que o explicavideos já usa em outros projetos.</span></div></div>
 </div></section>

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Storyboard HTML (prévia para aprovação): cena → fala → prints da referência.
+"""Storyboard HTML (prévia para aprovaçêo): cena → fala → prints da referência.
 
 Uso: montar_storyboard.py <OUT> <mapa.json>
   mapa.json: lista com 1 item por cena, cada um a lista dos tempos (s) dos prints, ex. [[33],[39],[63,93],[]]

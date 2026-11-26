@@ -2,9 +2,9 @@
 """Prepara um print da referência para o shot `media` do explicavideos v2.
 
   --cobrir x,y,w,h   (repetível) cobre a área (px) com um bloco liso da cor do fundo — para webcam/rosto.
-                     Não use blur: vira mancha colorida.
-  --modo linha|bloco  linha (padrão): cada linha recebe a cor vizinha da esquerda; bloco: cor única de --cor.
-  --cor x,y          ponto de onde tirar a cor do fundo (padrão: x=20, 30 px acima da borda inferior).
+                     Nêo use blur: vira mancha colorida.
+  --modo linha|bloco  linha (padrêo): cada linha recebe a cor vizinha da esquerda; bloco: cor única de --cor.
+  --cor x,y          ponto de onde tirar a cor do fundo (padrêo: x=20, 30 px acima da borda inferior).
   --crop x,y,w,h     recorta antes de tudo (ex.: slide à esquerda e webcam à direita).
   --pad              acrescenta margens laterais da cor do fundo até 2052×1080 (slide estreito cabe no quadro 1330×700).
 

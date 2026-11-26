@@ -1,4 +1,4 @@
-﻿# refazvideo
+ï»¿# refazvideo
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,52 +8,52 @@
 
 [![refazvideo](guia/assets/banner.jpg)](https://inematds.github.io/refazvideo/guia/)
 
-**ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
+**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-## O que Ã©
+## O que êÂ©
 
-O refazvideo Ã© um passo a passo, com ferramentas prontas, para um agente de IA (Claude Code ou Codex) refazer um vÃ­deo que vocÃª achou bom como um vÃ­deo explicativo seu, em portuguÃªs. Serve para quem produz conteÃºdo e quer explicar um assunto novo sem gravar a si mesmo. VocÃª entrega o assunto e o link; o agente baixa, transcreve, escreve um roteiro novo, mostra uma prÃ©via e sÃ³ gera o avatar depois do seu "pode fazer". Para usar, precisa do motor explicavideos, de uma conta HeyGen com o seu avatar e de uma mÃ¡quina com GPU.
+O refazvideo êÂ© um passo a passo, com ferramentas prontas, para um agente de IA (Claude Code ou Codex) refazer um vêÂ­deo que vocêÂª achou bom como um vêÂ­deo explicativo seu, em portuguêÂªs. Serve para quem produz conteêÂºdo e quer explicar um assunto novo sem gravar a si mesmo. VocêÂª entrega o assunto e o link; o agente baixa, transcreve, escreve um roteiro novo, mostra uma prêÂ©via e sêÂ³ gera o avatar depois do seu "pode fazer". Para usar, precisa do motor explicavideos, de uma conta HeyGen com o seu avatar e de uma mêÂ¡quina com GPU.
 
-## ðŸ“– Guia de uso
+## ê°Å¸ââ Guia de uso
 
 Guia completo (landing + passo a passo): **https://inematds.github.io/refazvideo/guia/**
 
 ---
 
-Refaz um vÃ­deo de referÃªncia como **vÃ­deo explicativo em portuguÃªs**, com o avatar e a voz do
-apresentador (HeyGen), as telas reais da referÃªncia com destaques sincronizados Ã  fala e animaÃ§Ãµes.
+Refaz um vêÂ­deo de referêÂªncia como **vêÂ­deo explicativo em portuguêÂªs**, com o avatar e a voz do
+apresentador (HeyGen), as telas reais da referêÂªncia com destaques sincronizados êÂ  fala e animaêÂ§êÂµes.
 
-**Como usar:** abra o Claude Code (ou Codex) nesta pasta e peÃ§a:
+**Como usar:** abra o Claude Code (ou Codex) nesta pasta e peêÂ§a:
 
-> FaÃ§a um vÃ­deo novo. Assunto: \<tema\>. ReferÃªncia: \<URL do vÃ­deo\>. NÃ£o citar: \<autor\>. Entrega: bot v3.
+> FaêÂ§a um vêÂ­deo novo. Assunto: \<tema\>. ReferêÂªncia: \<URL do vêÂ­deo\>. NêÂ£o citar: \<autor\>. Entrega: bot v3.
 
-O agente segue o `AGENTS.md`: baixa e transcreve a referÃªncia, escolhe os prints, escreve a **chamada** (a dor ou o
-desejo de quem assiste nos primeiros segundos, o nome do mÃ©todo, o fecho com pergunta; v1.6.1) e o roteiro,
-mostra um storyboard para aprovaÃ§Ã£o, gera o avatar no HeyGen **sÃ³ depois do "pode fazer"**, renderiza,
-confere quadros e entrega (Telegram e/ou YouTube). O formulÃ¡rio do pedido estÃ¡ em `modelos/pedido.md`.
+O agente segue o `AGENTS.md`: baixa e transcreve a referêÂªncia, escolhe os prints, escreve a **chamada** (a dor ou o
+desejo de quem assiste nos primeiros segundos, o nome do mêÂ©todo, o fecho com pergunta; v1.6.1) e o roteiro,
+mostra um storyboard para aprovaêÂ§êÂ£o, gera o avatar no HeyGen **sêÂ³ depois do "pode fazer"**, renderiza,
+confere quadros e entrega (Telegram e/ou YouTube). O formulêÂ¡rio do pedido estêÂ¡ em `modelos/pedido.md`.
 
-## ConteÃºdo
+## ConteêÂºdo
 
-| pasta | o quÃª |
+| pasta | o quêÂª |
 |---|---|
-| `AGENTS.md` | o passo a passo que o agente segue (regras, comandos, critÃ©rios de pronto) |
-| `LICOES.md` | o que jÃ¡ quebrou e a proteÃ§Ã£o para cada caso |
+| `AGENTS.md` | o passo a passo que o agente segue (regras, comandos, critêÂ©rios de pronto) |
+| `LICOES.md` | o que jêÂ¡ quebrou e a proteêÂ§êÂ£o para cada caso |
 | `modelos/` | pedido, configs v1/v2 do explicavideos |
-| `ferramentas/` | folhas de quadros, preparo de print (cobrir rosto, pad), validaÃ§Ã£o do visual, storyboard, download dos blocos HeyGen pelo estÃºdio, envio pelo bot v3 |
-| `exemplos/decisions-jev/` | caso real: roteiro, visual dos 2 blocos, comandos rodados ([vÃ­deo publicado](https://www.youtube.com/watch?v=O2061m5FG_I)) |
+| `ferramentas/` | folhas de quadros, preparo de print (cobrir rosto, pad), validaêÂ§êÂ£o do visual, storyboard, download dos blocos HeyGen pelo estêÂºdio, envio pelo bot v3 |
+| `exemplos/decisions-jev/` | caso real: roteiro, visual dos 2 blocos, comandos rodados ([vêÂ­deo publicado](https://www.youtube.com/watch?v=O2061m5FG_I)) |
 
-## PrÃ©-requisitos
+## PrêÂ©-requisitos
 
-- [`explicavideos`](https://github.com/inematds/explicavideos) (motor de render, HyperFrames 0.8.77) e `inemavox` (download/transcriÃ§Ã£o).
-- Conta HeyGen com avatar prÃ³prio, logada num perfil de navegador (`heygen-studio.mjs` usa o estÃºdio, nÃ£o a API).
+- [`explicavideos`](https://github.com/inematds/explicavideos) (motor de render, HyperFrames 0.8.77) e `inemavox` (download/transcriêÂ§êÂ£o).
+- Conta HeyGen com avatar prêÂ³prio, logada num perfil de navegador (`heygen-studio.mjs` usa o estêÂºdio, nêÂ£o a API).
 - `ffmpeg`, Python 3 com Pillow, Node 20+. Opcional: bot Telegram (openpcbotv3) e `yt-pubx`.
 
-Os caminhos de exemplo sÃ£o os da mÃ¡quina do INEMA (`/home/nmaldaner/...`); troque pelos seus.
+Os caminhos de exemplo sêÂ£o os da mêÂ¡quina do INEMA (`/home/nmaldaner/...`); troque pelos seus.
 
-## Uso responsÃ¡vel
+## Uso responsêÂ¡vel
 
-Use referÃªncias que vocÃª pode reaproveitar. O vÃ­deo novo Ã© uma explicaÃ§Ã£o prÃ³pria, com roteiro reescrito;
-nÃ£o reproduza o vÃ­deo original nem mostre o rosto de quem o apresentou.
+Use referêÂªncias que vocêÂª pode reaproveitar. O vêÂ­deo novo êÂ© uma explicaêÂ§êÂ£o prêÂ³pria, com roteiro reescrito;
+nêÂ£o reproduza o vêÂ­deo original nem mostre o rosto de quem o apresentou.
 
 Projetos e cursos gratuitos: https://inema.club
 

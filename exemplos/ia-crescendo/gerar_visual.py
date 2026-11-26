@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""refazvideo do hhHkaZRwBBU (20/10/2026): mesma fala/avatar da versão completa, visual = trechos animados do original.
+"""refazvideo do hhHkaZRwBBU (20/10/2026): mesma fala/avatar da versêo completa, visual = trechos animados do original.
 c(deixa, ini, fim) = clipe do original [ini, fim] s, cortado por ../clips/cortar.py (rosto do autor coberto).
 Grava visual/pt-b01.json, pt-b02.json e clips/lista.json."""
 import json
@@ -17,7 +17,7 @@ def c(at, a, b, **kw):
     d = {"type": "media", "at": at, "src": str(CL / nome), "focus": [0.5, 0.5], "zoom": [1.0, 1.0]}
     d.update(kw); return d
 
-def m(at, nome, k):   # tela PT da versão completa (só nas dicas finais, que o original não tem)
+def m(at, nome, k):   # tela PT da versêo completa (só nas dicas finais, que o original nêo tem)
     return {"type": "media", "at": at, "src": f"{PT}{nome}-s{k}.png", "focus": [0.5, 0.5], "zoom": [1.0, 1.06], "calm": True}
 
 def st(at, txt): return {"type": "statement", "at": at, "text": txt}
@@ -34,10 +34,10 @@ S = {
  ],
  "2": [
    c("Etapa um", 22.4, 26.5),
-   c("O ChatGPT não", 24.5, 30.5), c("aplicativo em volta", 30, 36),
+   c("O ChatGPT nêo", 24.5, 30.5), c("aplicativo em volta", 30, 36),
    c("Quando você escreve", 36, 42), c("Primeiro o prompt", 42, 48),
    c("passa de três", 48, 53), c("começa pela data", 52.5, 59.5),
-   c("Depois vêm as", 59, 66), c("a conversa inteira", 72, 84), c("O modelo não tem", 66, 72),
+   c("Depois vêm as", 59, 66), c("a conversa inteira", 72, 84), c("O modelo nêo tem", 66, 72),
  ],
  "3": [
    c("E aqui mora", 84, 94), c("Cada conta intermediária", 107, 119), c("quanto maior a entrada", 95, 106),
@@ -45,37 +45,37 @@ S = {
  ],
  "4": [
    c("Etapa dois", 123.3, 127),
-   c("Modelos menores ficam", 127, 138), c("São os classificadores", 138, 156),
+   c("Modelos menores ficam", 127, 138), c("Sêo os classificadores", 138, 156),
    c("Na Anthropic", 156, 161.5), c("uns cinco por cento", 161, 167.5), c("hoje custa menos", 167, 174),
    c("A OpenAI faz", 174, 183.5), c("menos de dezoito", 186.6, 192.4),
  ],
  "5": [
    c("Etapa três", 198.5, 203),
-   c("Quem faz a conversão", 220, 234), c("A pergunta o que", 249, 256), c("A palavra ChatGPT", 254, 258.5),
-   c("E strawberry", 258, 268), c("O modelo não vê", 264, 274),
+   c("Quem faz a conversêo", 220, 234), c("A pergunta o que", 249, 256), c("A palavra ChatGPT", 254, 258.5),
+   c("E strawberry", 258, 268), c("O modelo nêo vê", 264, 274),
  ],
  "6": [
-   c("Com números acontece", 274, 284), c("São picados em", 284, 296), c("é por isso que a IA erra", 296, 310),
+   c("Com números acontece", 274, 284), c("Sêo picados em", 284, 296), c("é por isso que a IA erra", 296, 310),
    c("Hello world", 316, 323), c("A mesma frase em hindi", 321, 327), c("O inglês é uma", 324, 335.4),
  ],
  "7": [
    c("Etapa quatro", 341, 345),
-   c("O modelo não mora", 343, 349), c("Mora em prédios", 347.5, 353), c("o Google processa", 367.6, 372),
+   c("O modelo nêo mora", 343, 349), c("Mora em prédios", 347.5, 353), c("o Google processa", 367.6, 372),
    c("E o seu pedido", 372, 380), c("junto com o de outras", 378, 389.9),
    st("E aqui vem", "Quem divide a GPU **muda a sua resposta**"),
    c("A mesma pergunta", 398.6, 406), c("porque as contas mudam", 404, 414.9),
  ],
  "8": [
    c("Etapa cinco", 417.5, 421),
-   c("Seus tokens passam", 421, 427), c("Pensa numa equação", 426, 432),
-   c("Quase tudo isso", 432, 438.4), c("Ele propôs a atenção", 440.6, 450), c("Se a frase tem banco e rio", 450, 460), c("Se tem banco e empréstimo", 460, 470),
+   c("Seus tokens passam", 421, 427), c("Pensa numa equaçêo", 426, 432),
+   c("Quase tudo isso", 432, 438.4), c("Ele propôs a atençêo", 440.6, 450), c("Se a frase tem banco e rio", 450, 460), c("Se tem banco e empréstimo", 460, 470),
    c("O GPT três", 483.2, 491), c("organizados em matrizes", 490, 502.9),
  ],
  "9": [
    c("Etapa seis", 509.6, 513),
    c("Cada passada inteira", 512, 515.4), c("Para gerar o próximo", 518.6, 531), c("Até a palavra ChatGPT", 532, 540),
    c("E é por isso", 551, 572),
-   st("E repara no principal", "O modelo não diz a verdade: escolhe o **mais provável**"),
+   st("E repara no principal", "O modelo nêo diz a verdade: escolhe o **mais provável**"),
    c("Pergunta a capital", 579.2, 583), c("Quando o provável", 582, 584.9),
  ],
  "10": [
@@ -85,7 +85,7 @@ S = {
    c("E repara nas palavras", 624, 638), c("Como o modelo sempre", 638, 650), c("É assim que ele confere", 650, 657.9),
  ],
  "11": [
-   c("O outro caminho", 663.2, 669), c("Hoje os modelos estão", 666, 672), c("O programa recebe texto", 671, 678),
+   c("O outro caminho", 663.2, 669), c("Hoje os modelos estêo", 666, 672), c("O programa recebe texto", 671, 678),
    c("Uma busca na web", 677, 684), c("o site e o período", 681, 688), c("o programa consulta", 688, 697),
    c("Quem busca é o programa", 696, 701.5), c("Com o resultado na", 701, 712),
    c("Essa volta inteira", 713, 719.9),

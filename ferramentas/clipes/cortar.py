@@ -2,8 +2,8 @@
 """Corta da referência os trechos animados listados em lista.json ([[ini, fim, nome.mp4], ...]), sem áudio.
 Uso: cortar.py --src <video.mp4> --rosto <rosto.json> --dir <pasta dos clipes> [--caixa x,y,w,h] [--livre ate_s] [--refaz]
 - trecho com o apresentador em tela cheia: avisa (ajustar ini/fim ou confirmar na folha que é página branca);
-- apresentador no canto (pip a ±1,5 s do trecho): coberto com delogo na --caixa (padrão 1560,240,355,500);
-- --livre N: trechos que terminam até N s não levam cobertura (ex.: abertura com foto de pessoas no canto).
+- apresentador no canto (pip a ±1,5 s do trecho): coberto com delogo na --caixa (padrêo 1560,240,355,500);
+- --livre N: trechos que terminam até N s nêo levam cobertura (ex.: abertura com foto de pessoas no canto).
 Depois monta folhaNN.jpg (início/meio/fim de cada clipe) para conferir antes do render."""
 import argparse, json, subprocess
 from pathlib import Path
@@ -18,7 +18,7 @@ a = ap.parse_args()
 
 
 def fundo_liso(src, ini, fim, x, y, w, h):
-    """Cor hex do fundo em volta da caixa se for liso e igual em início/meio/fim do trecho; senão None (usa delogo)."""
+    """Cor hex do fundo em volta da caixa se for liso e igual em início/meio/fim do trecho; senêo None (usa delogo)."""
     cores = []
     for t in (ini + 0.1, (ini + fim) / 2, fim - 0.1):
         raw = subprocess.run(['ffmpeg', '-v', 'error', '-ss', f'{t:.2f}', '-i', src, '-frames:v', '1', '-f', 'rawvideo',
@@ -42,7 +42,7 @@ for ini, fim, nome in lista:
     if cheia: erros.append(f'{nome}: tela cheia em {cheia}')
     pip = any(q['pip'] for q in R if ini - 1.5 <= q['t'] <= fim + 1.5) and fim > a.livre
     cor = fundo_liso(a.src, ini, fim, int(x), int(y), int(w), int(h)) if pip and a.preencher else None
-    if pip and cor:  # faixa lisa de 8 px à esquerda da caixa, esticada por cima: mesma cor do fundo, sem conversão
+    if pip and cor:  # faixa lisa de 8 px à esquerda da caixa, esticada por cima: mesma cor do fundo, sem conversêo
         vf = (f'split[a][b];[b]crop=8:{h}:{int(x) - 30}:{y},scale={w}:{h}[p];[a][p]overlay={x}:{y},format=yuv420p')
     else:
         vf = (f'delogo=x={x}:y={y}:w={w}:h={h},' if pip else '') + 'format=yuv420p'

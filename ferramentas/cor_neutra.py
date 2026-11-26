@@ -6,7 +6,7 @@
 
 Medida: amarelo = (R+G)/2 - B da imagem inteira (0-255). Foto neutra fica em 0-10; o gerador entrega 25-55.
 Acima de 18 a imagem é puxada para o cinza até ~12 (mantém o calor da pele). Idempotente.
-Mesma regra do portão de imagens do reel7etapas (cmd cor). Imagem que PRECISA ser quente (fogo, pôr do sol): não passe.
+Mesma regra do portêo de imagens do reel7etapas (cmd cor). Imagem que PRECISA ser quente (fogo, pôr do sol): nêo passe.
 """
 import shutil, sys
 from pathlib import Path
@@ -24,7 +24,7 @@ def corrigir(a):
     im = Image.open(a).convert("RGB"); antes = amarelo(im)
     if antes <= CORRIGE:
         return antes, antes
-    orig = a.with_name(a.stem + "-amarela" + a.suffix)   # não "-orig": capa-orig.png já é a capa sem deslocamento
+    orig = a.with_name(a.stem + "-amarela" + a.suffix)   # nêo "-orig": capa-orig.png já é a capa sem deslocamento
     if not orig.exists():
         shutil.copy2(a, orig)
     r, g, b = ImageStat.Stat(im.resize((256, 256))).mean; cinza = (r + g + b) / 3

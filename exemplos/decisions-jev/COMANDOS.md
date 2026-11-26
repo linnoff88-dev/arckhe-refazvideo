@@ -25,13 +25,13 @@ for t in 357 393 423 453 471; do ferramentas/preparar_print.py $OUT/media/raw-$t
 for t in 297 309 321 495 525 537; do ferramentas/preparar_print.py $OUT/media/raw-$t.png $OUT/media/s-$t.png --cobrir 1516,676,377,362; done
 ferramentas/preparar_print.py $OUT/media/raw-339.png $OUT/media/s-339.png --cobrir 1610,22,310,292
 
-# 3. roteiro ($OUT/roteiro/pt.json = roteiro-pt.json) + storyboard → aprovação
+# 3. roteiro ($OUT/roteiro/pt.json = roteiro-pt.json) + storyboard → aprovaçêo
 ferramentas/montar_storyboard.py $OUT mapa.json
 
 # 4. explicavideos v1 (configs = modelos/ com <ID>=decisions-jev, <OUT>=$OUT)
 cd ~/projetos/explicavideos
 EXPLICAVIDEOS_CONFIG=examples/decisions-jev.json python3 explica.py prepare
-# Xvfb :99 (se não estiver no ar)
+# Xvfb :99 (se nêo estiver no ar)
 systemd-run --user --collect --unit=explicavideos-display /usr/bin/Xvfb :99 -screen 0 1920x1080x24 -nolisten tcp
 # HeyGen pelo estúdio (depois de gravar $OUT/v1/APROVADO_HEYGEN)
 for n in 01 02; do DISPLAY=:99 timeout 600 node engine/heygen-studio.mjs --titulo EXPLICA-DECISIONS-JEV-PT-B$n-v1 \
@@ -61,4 +61,4 @@ node ~/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs $OUT/v2/final/decisions
 ```
 
 ## Tempo real
-Preparação (roteiro, prints, visual): ~1 h de agente. HeyGen: ~1 h em fila + minutos por bloco. v1: ~10 min. v2: ~15 min por passada.
+Preparaçêo (roteiro, prints, visual): ~1 h de agente. HeyGen: ~1 h em fila + minutos por bloco. v1: ~10 min. v2: ~15 min por passada.
