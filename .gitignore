@@ -1,5 +1,5 @@
 *.mp4
-*.png
+# *.png
 *.jpg
 __pycache__/
 !guia/assets/*

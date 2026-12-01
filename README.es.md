@@ -1,6 +1,6 @@
 # refazvideo
 
-[![refazvideo](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![refazvideo](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-refazvideo/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ refazvideo es un paso a paso, con herramientas listas, para que un agente de IA 
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-refazvideo/guia/es/**
 
 ---
 
