@@ -38,7 +38,7 @@ for n in 01 02; do DISPLAY=:99 timeout 600 node engine/heygen-studio.mjs --titul
   --fala-arquivo $OUT/v1/blocos/pt-b$n.txt --perfil ~/.cache/ARCKHÉccbot/perfil-heygen --template TEMPLATE-AVATAR16 \
   > $OUT/v1/verification/submit-pt-$n.log 2>&1; grep -o 'create-v4/[a-f0-9]\{32\}' $OUT/v1/verification/submit-pt-$n.log | head -1; done
 # → gravar cada id em v1/blocos/manifest.json ("id", "status":"submitted", "via":"estudio")
-~/projetos/refazvideo/ferramentas/baixa_blocos.sh $OUT
+~/projetos/arckhe-refazvideo/ferramentas/baixa_blocos.sh $OUT
 # render + montagem v1 (sem submit/monitor/publish)
 for s in render:produce_blocks.py assemble:wait_assembly.py; do
   systemd-run --user --collect --unit=explica-decisions-jev-${s%%:*} --slice=explica.slice -p MemoryMax=16G -p MemorySwapMax=0 \
@@ -49,14 +49,14 @@ for s in render:produce_blocks.py assemble:wait_assembly.py; do
 export EXPLICAVIDEOS_CONFIG=examples/decisions-jev-v2.json
 python3 engine/v2/setup_output.py
 cp $OUT/visual/pt-b0*.json $OUT/v2/visual-v2/
-~/projetos/refazvideo/ferramentas/validar_visual.py $OUT/roteiro/pt.json $OUT/visual/pt-b0*.json
+~/projetos/arckhe-refazvideo/ferramentas/validar_visual.py $OUT/roteiro/pt.json $OUT/visual/pt-b0*.json
 python3 engine/v2/build_block.py 1 --strict; python3 engine/v2/build_block.py 2 --strict
 systemd-run --user --scope --slice=explica.slice -p MemoryMax=16G -p MemorySwapMax=0 env EXPLICAVIDEOS_CONFIG=$EXPLICAVIDEOS_CONFIG \
   bash -c 'engine/v2/run_lane.sh 1 2 && python3 engine/assemble_languages.py'
 
 # 6. entrega
 ffmpeg -i $OUT/v2/final/decisions-jev-pt.mp4 -vf scale=1280:720 -c:v libx264 -b:v 850k -maxrate 1100k -bufsize 2200k -c:a aac -b:a 96k -movflags +faststart $OUT/v2/final/decisions-jev-pt-720p.mp4
-node ~/projetos/refazvideo/ferramentas/enviar_bot_v3.mjs $OUT/v2/final/decisions-jev-pt-720p.mp4 "Decisions API × Jev · em português"
+node ~/projetos/arckhe-refazvideo/ferramentas/enviar_bot_v3.mjs $OUT/v2/final/decisions-jev-pt-720p.mp4 "Decisions API × Jev · em português"
 ~/projetos/yt-pubx/yt-pubx publicar $OUT/v2/final/decisions-jev-pt.mp4 --canal lives1 --legenda $OUT/v2/final/decisions-jev-pt.srt --contexto "..." --dry-run
 ```
 
