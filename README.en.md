@@ -1,6 +1,6 @@
 # refazvideo
 
-[![refazvideo](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-refazvideo/guia/en/)
+[![refazvideo](https://linnoff88-dev.github.io/arckhe-refazvideo/guia/)](https://linnoff88-dev.github.io/arckhe-refazvideo/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -37,7 +37,7 @@ checks frames and delivers (Telegram and/or YouTube). The request form is in `mo
 
 ## Prerequisites
 
-- [`explicavideos`](https://github.com/linnoff88-dev/explicavideos) (render engine, HyperFrames 0.8.77) and `ARCKHÉvox` (download/transcription).
+- [`explicavideos`](https://github.com/linnoff88-dev/arckhe-explicavideos) (render engine, HyperFrames 0.8.77) and `ARCKHÉvox` (download/transcription).
 - A HeyGen account with your own avatar, logged in to a browser profile (`heygen-studio.mjs` uses the studio, not the API).
 - `ffmpeg`, Python 3 with Pillow, Node 20+. Optional: Telegram bot (openpcbotv3) and `yt-pubx`.
 

@@ -1,6 +1,6 @@
 # refazvideo
 
-[![refazvideo](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-refazvideo/guia/es/)
+[![refazvideo](https://linnoff88-dev.github.io/arckhe-refazvideo/guia/)](https://linnoff88-dev.github.io/arckhe-refazvideo/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -37,7 +37,7 @@ revisa cuadros y entrega (Telegram y/o YouTube). El formulario del pedido está 
 
 ## Requisitos previos
 
-- [`explicavideos`](https://github.com/linnoff88-dev/explicavideos) (motor de render, HyperFrames 0.8.77) e `ARCKHÉvox` (descarga/transcripción).
+- [`explicavideos`](https://github.com/linnoff88-dev/arckhe-explicavideos) (motor de render, HyperFrames 0.8.77) e `ARCKHÉvox` (descarga/transcripción).
 - Cuenta de HeyGen con avatar propio, con sesión iniciada en un perfil de navegador (`heygen-studio.mjs` usa el estudio, no la API).
 - `ffmpeg`, Python 3 con Pillow, Node 20+. Opcional: bot de Telegram (openpcbotv3) y `yt-pubx`.
 

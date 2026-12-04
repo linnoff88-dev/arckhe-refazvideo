@@ -38,7 +38,7 @@ confere quadros e entrega (Telegram e/ou YouTube). O formulário do pedido está
 
 ## Pré-requisitos
 
-- [`explicavideos`](https://github.com/linnoff88-dev/explicavideos) (motor de render, HyperFrames 0.8.77) e `arckhevox` (download/transcrição).
+- [`explicavideos`](https://github.com/linnoff88-dev/arckhe-explicavideos) (motor de render, HyperFrames 0.8.77) e `arckhevox` (download/transcrição).
 - Conta HeyGen com avatar próprio, logada num perfil de navegador (`heygen-studio.mjs` usa o estúdio, não a API).
 - `ffmpeg`, Python 3 com Pillow, Node 20+. Opcional: bot Telegram (openpcbotv3) e `yt-pubx`.
 
