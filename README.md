@@ -49,4 +49,4 @@ Os caminhos de exemplo são os da máquina do ARCKHÉ AI (`/home/nmaldaner/...`)
 Use referências que você pode reaproveitar. O vídeo novo é uma explicação própria, com roteiro reescrito;
 não reproduza o vídeo original nem mostre o rosto de quem o apresentou.
 
-Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-refazvideo
+Projetos e cursos gratuitos: https://linnoff88-dev.github.io/arckhe-refazvideo/
